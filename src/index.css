@@ -5,9 +5,67 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color:rgb(229, 137, 137);
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.options
+{
+  display:flex;
+  background-color: beige;
+}
+.container .options
+{
+  margin-top: -18px;
+
+
+}
+.container
+{
+  background-color: lightblue;
+  margin:auto;
+  margin-top: 30px;
+  border-radius: 11px;
+  width: 600px;
+  padding: 50px;
+}.container input
+{
+  width: 22px;
+  cursor: pointer;
+}
+.container p
+{
+  font-size: 20px;
+  margin-left: 10px;
+}
+button
+{
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 11px;
+  width: 140px;
+  height: 40px;
+  font-size: 22px;
+  border-radius: 11px;
+  background-color: lightgreen;  
+  font:bold;
+  
+}
+h1
+{
+  text-align: center;
+  font-size: 40px;
+  background-color: crimson;
+}
+h2
+{
+  text-align: center;
+  font-size: 30px;
+  background-color: lightcoral;
+}
+  
